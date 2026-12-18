@@ -1,0 +1,301 @@
+sample_idx,uniqueID,drugName,condition,rating,gold_side_effects
+0,10925,Terbinafine,"Onychomycosis, Toenail",5,
+1,94146,Trintellix,Major Depressive Disorder,9,"nau,ble"
+2,182322,Mirena,Birth Control,10,ble
+3,163593,Mirtazapine,Anxiety,9,fat
+4,226494,Etonogestrel,Birth Control,5,"ble,acn,moo"
+5,8035,Xanax,Anxiety,10,
+6,68724,Medroxyprogesterone,Birth Control,10,ble
+7,23669,Natalizumab,Multiple Sclerosis,10,
+8,231648,Trazodone,Insomnia,9,fat
+9,223996,Mometasone,"Asthma, Maintenance",10,
+10,100303,Desogestrel / ethinyl estradiol,Birth Control,10,moo
+11,173795,Prinzide,High Blood Pressure,8,
+12,42688,Concerta,ADHD,8,ins
+13,211526,Cobicistat / elvitegravir / emtricitabine / tenofovir alafenamide,HIV Infection,10,
+14,148314,Norethindrone,Abnormal Uterine Bleeding,7,wg
+15,212761,Phenergan,Nausea/Vomiting,10,fat
+16,27014,Ultram,Back Pain,2,
+17,196756,Paroxetine,Anxiety and Stress,10,
+18,90130,Dronabinol,Post Traumatic Stress Disorder,4,
+19,47189,Thyroid desiccated,Underactive Thyroid,10,
+20,194385,Crestor,High Cholesterol,9,
+21,228133,Etonogestrel,Birth Control,10,
+22,46087,Phendimetrazine,Obesity,9,
+23,225922,Bupropion,Depression,9,"ins,dry"
+24,20971,Acyclovir,Herpes Simplex,7,
+25,117538,Nortriptyline,Migraine Prevention,8,"swe,ins,moo"
+26,41400,Acetaminophen / oxycodone,Pain,2,
+27,180469,Diclofenac,Pain,8,
+28,152999,Doxycycline,Pelvic Inflammatory Disease,7,
+29,63595,Epiduo,Acne,10,
+30,145196,Etonogestrel,Birth Control,8,
+31,42412,Atenolol,High Blood Pressure,8,
+32,13345,Amphetamine / dextroamphetamine,ADHD,5,
+33,49896,Gabapentin,Fibromyalgia,1,"fat,ins,moo"
+34,125684,Flagyl,Bacterial Infection,7,
+35,208088,Zyclara,Keratosis,6,
+36,154883,Metronidazole,Bacterial Vaginitis,1,
+37,20240,Macrobid,Urinary Tract Infection,8,"nau,hea"
+38,6922,Aluminum chloride hexahydrate,Hyperhidrosis,10,
+39,54407,Bupropion / naltrexone,Obesity,10,nau
+40,133841,Restasis,Keratoconjunctivitis Sicca,1,
+41,56516,Humira,Rheumatoid Arthritis,10,
+42,69112,Medroxyprogesterone,Birth Control,8,"ble,wg"
+43,17394,Dyanavel XR,ADHD,8,ins
+44,7128,Aluminum chloride hexahydrate,Hyperhidrosis,10,
+45,60408,NuvaRing,Birth Control,3,"anx,pal,lib,vom,moo"
+46,164655,Diclofenac,Osteoarthritis,10,
+47,65974,Propranolol,Panic Disorder,8,
+48,105589,Methylprednisolone,Inflammatory Conditions,2,
+49,5241,Zonisamide,Seizures,1,
+50,133002,Loestrin 24 Fe,Birth Control,10,
+51,210977,Carisoprodol,Muscle Spasm,9,
+52,176166,Lorazepam,Anxiety,10,fat
+53,18709,Cabergoline,Hyperprolactinemia,8,
+54,168193,Rizatriptan,Migraine,10,
+55,187756,Pyrimethamine / sulfadoxine,Malaria,10,
+56,181029,Olopatadine,Seasonal Allergic Conjunctivitis,9,
+57,95726,MS Contin,Pain,9,
+58,167953,Kariva,Birth Control,9,"moo,hea,cra"
+59,64975,Sertraline,Social Anxiety Disorder,10,ins
+60,99002,Lutera,Birth Control,10,"moo,dep"
+61,16162,Ethinyl estradiol / norethindrone,Birth Control,1,"anx,vom,swe,hea,nau"
+62,113089,Bisacodyl,Constipation,2,"cra,swe"
+63,20995,Acyclovir,Herpes Simplex,8,
+64,37804,Reclipsen,Birth Control,3,ble
+65,211429,Mirabegron,Overactive Bladde,2,
+66,137620,Ocular lubricant,Eye Redness,9,
+67,209322,Nifedipine,Raynaud's Syndrome,9,
+68,115537,Propofol,Anesthesia,10,
+69,34083,Zoledronic acid,Osteolytic Bone Metastases of Solid Tumors,9,hai
+70,59707,NuvaRing,Birth Control,2,wg
+71,169791,Amitriptyline,Migraine Prevention,3,
+72,206104,Interferon beta-1a,Multiple Sclerosis,10,hea
+73,50856,Azithromycin,Chlamydia Infection,9,"dia,nau"
+74,231269,Trazodone,Sedation,9,
+75,69392,Buprenorphine,Pain,10,
+76,128319,Phentermine,Weight Loss,8,dry
+77,109245,Nexplanon,Birth Control,1,dep
+78,224988,Bupropion,ADHD,5,
+79,64590,Sertraline,Panic Disorder,7,
+80,134280,Lidoderm,Pain,2,
+81,141733,Escitalopram,Premenstrual Dysphoric Disorder,9,
+82,75198,Mirapex,Restless Legs Syndrome,8,
+83,145269,Etonogestrel,Birth Control,2,"ble,diz"
+84,172779,Clonazepam,Insomnia,9,
+85,40446,Savella,Fibromyalgia,9,nau
+86,118183,Naltrexone,Alcohol Dependence,10,
+87,137082,Isotretinoin,Rosacea,10,
+88,78792,OnabotulinumtoxinA,Migraine Prevention,1,ras
+89,45416,Fluoxetine,Depression,10,ins
+90,53956,Minoxidil,Alopecia,6,
+91,207114,Quillivant XR,ADHD,6,
+92,192020,Drospirenone / ethinyl estradiol,Acne,2,
+93,201909,Sitagliptin,"Diabetes, Type 2",9,
+94,170997,Quetiapine,Bipolar Disorder,6,fat
+95,191598,Lisdexamfetamine,ADHD,10,
+96,4257,Belviq,Weight Loss,9,hea
+97,224503,Alprazolam Intensol,Anxiety,10,
+98,124289,Skyla,Birth Control,8,"cra,ble"
+99,231611,Trazodone,Insomnia,10,
+100,18428,Zolpidem,Insomnia,9,
+101,111605,Cipro,Urinary Tract Infection,1,"ins,anx"
+102,124281,Skyla,Birth Control,10,
+103,188819,Xeloda,"Breast Cancer, Metastatic",2,dia
+104,113402,Bisacodyl,Constipation,7,"cra,nau,vom,swe"
+105,230862,Milnacipran,Fibromyalgia,10,swe
+106,162214,Excedrin PM,Headache,1,
+107,184161,Hydroxyzine,Anxiety,9,
+108,222030,Fluconazole,Vaginal Yeast Infection,8,
+109,134192,Prednisone,Ulcerative Colitis,2,moo
+110,145138,Etonogestrel,Birth Control,8,"fat,dep,wg,acn"
+111,44991,Fluoxetine,Panic Disorder,8,
+112,6520,Sodium biphosphate / sodium phosphate,Constipation,10,
+113,70347,Zofran,Nausea/Vomiting,9,con
+114,106901,Implanon,Birth Control,3,"ble,ras"
+115,208277,Oseltamivir,Influenza,2,
+116,195277,Prometrium,Premature Lab,8,
+117,55062,Bupropion / naltrexone,Obesity,8,"nau,con,ins"
+118,145228,Etonogestrel,Birth Control,8,"wg,dep,anx"
+119,206201,Eflornithine,Hirsutism,10,
+120,158824,Methylphenidate,ADHD,9,
+121,217278,Clarithromycin,Upper Respiratory Tract Infection,5,"dia,pal"
+122,205384,Pristiq,Depression,10,
+123,103974,Ethinyl estradiol / levonorgestrel,Birth Control,5,"moo,cra,ble"
+124,108953,Nexplanon,Birth Control,8,ble
+125,152042,Chantix,Smoking Cessation,9,nau
+126,25771,Ethinyl estradiol / norelgestromin,Birth Control,9,wg
+127,76402,Liraglutide,Obesity,10,hea
+128,185461,Saxenda,Weight Loss,10,
+129,15092,Ethinyl estradiol / norethindrone,Birth Control,7,hea
+130,213118,Phenelzine,Depression,8,wg
+131,100506,Desogestrel / ethinyl estradiol,Birth Control,2,"cra,lib,dep,moo"
+132,13378,Amphetamine / dextroamphetamine,Narcolepsy,9,
+133,169700,Amitriptyline,Pain,10,
+134,87534,Naproxen,Sciatica,2,
+135,43792,Acetaminophen / codeine,Pain,7,
+136,170946,Quetiapine,Insomnia,10,fat
+137,45079,Fluoxetine,Anxiety and Stress,9,
+138,128892,Phentermine,Weight Loss,2,
+139,93315,Vortioxetine,Depression,10,
+140,92969,Vortioxetine,Major Depressive Disorder,9,"nau,dry"
+141,206314,Mesalamine,"Ulcerative Colitis, Maintenance",10,
+142,23161,Methadone,Pain,10,
+143,57559,Insulin isophane / insulin regular,"Diabetes, Type 2",10,
+144,34185,Tramadol,Pain,1,nau
+145,5129,Orsythia,Ovarian Cysts,7,"acn,moo,ins,fat,cra"
+146,80094,Benzonatate,Cough,1,
+147,21560,Erlotinib,Non-Small Cell Lung Cance,10,
+148,64458,Sertraline,Post Traumatic Stress Disorder,10,
+149,231268,Trazodone,Reflex Sympathetic Dystrophy Syndrome,5,
+150,48771,Ethinyl estradiol / levonorgestrel,Birth Control,4,"ble,acn"
+151,41174,Acetaminophen / oxycodone,Chronic Pain,10,
+152,59283,Lansoprazole,GERD,1,
+153,194757,Pseudoephedrine,Nasal Congestion,4,pal
+154,107060,Implanon,Birth Control,10,ble
+155,150644,Sulfamethoxazole / trimethoprim,Urinary Tract Infection,1,"hea,diz,ins,nau"
+156,25100,Hylan g-f 20,Osteoarthritis,9,
+157,8929,Viagra,Erectile Dysfunction,9,"fat,hea"
+158,151510,Chantix,Smoking Cessation,10,
+159,221710,Dexlansoprazole,Barrett's Esophagus,7,dia
+160,108686,Nexplanon,Birth Control,1,"moo,dep"
+161,113771,Systane Balance,Eye Redness,10,
+162,218981,Depakote,Bipolar Disorder,8,fat
+163,114660,Methotrexate,Rheumatoid Arthritis,4,nau
+164,119961,Losartan,High Blood Pressure,1,pal
+165,187879,Etonogestrel,Birth Control,10,
+166,17458,Ethinyl estradiol / etonogestrel,Birth Control,4,"lib,moo,fat,wg"
+167,49678,Ethinyl estradiol / levonorgestrel,Birth Control,8,"swe,cra"
+168,36844,Fentanyl,Pain,9,"swe,con"
+169,215475,Copper,Birth Control,10,"cra,ble"
+170,217370,Clarithromycin,Bronchitis,1,"hea,ins,diz"
+171,172726,Clonazepam,Panic Disorder,10,
+172,121586,Venlafaxine,Depression,6,fat
+173,63478,Epiduo,Acne,1,ras
+174,177836,Duloxetine,Back Pain,1,lib
+175,59879,NuvaRing,Birth Control,1,
+176,168196,Rizatriptan,Migraine,10,fat
+177,1537,Eluxadoline,Irritable Bowel Syndrome,4,"nau,fat"
+178,162269,Hyaluronan,Osteoarthritis,1,
+179,215377,Senna,Constipation,2,vom
+180,27550,Ivermectin,Head Lice,10,
+181,61482,Citalopram,Depression,1,
+182,190739,Zetia,High Cholesterol,10,
+183,98243,Nexplanon,Birth Control,3,ble
+184,54923,Bupropion / naltrexone,Obesity,9,
+185,202635,Hydroxychloroquine,Sjogren's Syndrome,9,"pal,hea"
+186,125529,Dulcolax,Constipation,6,dia
+187,158352,Premarin Vaginal,Postmenopausal Symptoms,10,
+188,87561,Naproxen,Muscle Pain,6,
+189,52712,Allegra-D 24 Hour,Allergic Rhinitis,9,"ins,con,cra"
+190,98301,Nexplanon,Birth Control,10,wg
+191,82175,Liraglutide,Obesity,9,nau
+192,54241,Naloxegol,"Constipation, Drug Induced",9,
+193,210613,Mirtazapine,Insomnia,1,"moo,anx"
+194,134997,Dapsone,Acne,10,
+195,168233,Rizatriptan,Migraine,10,
+196,144698,Etonogestrel,Birth Control,1,"ble,fat"
+197,3241,Nitrofurantoin,Bladder Infection,8,fat
+198,80930,Delsym,Cough,1,
+199,215005,Fluoxetine / olanzapine,Bipolar Disorder,7,wg
+200,187030,Famciclovir,"Herpes Simplex, Mucocutaneous/Immunocompetent Host",8,
+201,222047,Fluconazole,Vaginal Yeast Infection,10,
+202,184429,Hydroxyzine,Sedation,10,fat
+203,227192,Etonogestrel,Birth Control,2,ble
+204,72775,Ethinyl estradiol / norethindrone,Birth Control,1,ble
+205,44246,Ethinyl estradiol / norgestimate,Birth Control,9,"fat,nau,ble"
+206,83503,Levocetirizine,Urticaria,10,
+207,156281,Ropinirole,Restless Legs Syndrome,9,
+208,128921,Phentermine,Weight Loss,7,"dry,hea"
+209,70143,Dimethyl fumarate,Multiple Sclerosis,8,"vom,dia,cra"
+210,221506,Makena,Premature Lab,7,
+211,198437,Exenatide,"Diabetes, Type 2",6,nau
+212,161722,Remeron,Depression,8,"wg,fat"
+213,217232,Clarithromycin,Sinusitis,5,"diz,fat,ins"
+214,133314,Tri-Sprintec,Birth Control,8,"nau,hea"
+215,60887,Kombiglyze XR,"Diabetes, Type 2",6,"ins,fat"
+216,125058,Dulcolax,Constipation,10,cra
+217,185172,Harvoni,Hepatitis C,10,
+218,153289,Doxycycline,Acne,7,nau
+219,26300,Sprintec,Birth Control,9,
+220,198875,Depo-Provera,Birth Control,6,"ble,hea,cra,dep"
+221,214133,Tioconazole,Vaginal Yeast Infection,2,
+222,94688,Abilify,Schizoaffective Disorder,9,"ins,wg"
+223,179796,Adapalene / benzoyl peroxide,Acne,3,
+224,226943,Etonogestrel,Birth Control,10,acn
+225,196241,Fluvoxamine,Obsessive Compulsive Disorder,9,dry
+226,153059,Doxycycline,Acne,10,
+227,196743,Paroxetine,Panic Disorder,10,
+228,192559,Drospirenone / ethinyl estradiol,Birth Control,6,"wg,nau,acn"
+229,24110,Tretinoin,Photoaging of the Skin,9,
+230,47622,Caverject Impulse,Erectile Dysfunction,9,
+231,159227,TriNessa,Abnormal Uterine Bleeding,10,
+232,187708,Codeine / guaifenesin,Cough,10,
+233,184143,Hydroxyzine,Anxiety,1,fat
+234,42919,Xulane,Birth Control,3,"wg,anx,lib"
+235,137375,Isotretinoin,Acne,9,
+236,82861,Paxil,Anxiety,9,
+237,166694,Levonorgestrel,Birth Control,10,"cra,ble,moo"
+238,57128,MiraLax,Constipation,9,
+239,134135,Prednisone,Pharyngitis,10,
+240,1934,Polyethylene glycol 3350,Constipation,10,
+241,211707,Lamotrigine,Anxiety,10,
+242,153724,Amoxicillin,Dental Abscess,9,
+243,110266,Nexplanon,Birth Control,2,"acn,ble"
+244,67128,Magnesium hydroxide,Constipation,10,
+245,125400,Dulcolax,Constipation,9,"cra,dia"
+246,202913,Glipizide / metformin,"Diabetes, Type 2",6,
+247,38022,Adipex-P,Weight Loss,10,
+248,49050,Ethinyl estradiol / levonorgestrel,Birth Control,2,ble
+249,93272,Vortioxetine,Depression,10,ins
+250,11804,Trulicity,"Diabetes, Type 2",1,
+251,11104,Drospirenone / ethinyl estradiol / levomefolate calcium,Acne,9,"ble,nau"
+252,12485,Ortho Micronor,Birth Control,8,
+253,153306,Doxycycline,Rosacea,1,nau
+254,162942,Rapaflo,Benign Prostatic Hyperplasia,3,
+255,222740,Topamax,Migraine Prevention,10,
+256,142259,Levonorgestrel,Birth Control,7,"cra,ble"
+257,119847,Losartan,High Blood Pressure,4,
+258,44305,Ethinyl estradiol / norgestimate,Birth Control,5,"anx,moo,fat,acn,ble,cra,hai"
+259,101471,Xeljanz,Rheumatoid Arthritis,1,dia
+260,26893,Insulin degludec,"Diabetes, Type 1",2,ras
+261,47830,Adapalene,Acne,7,
+262,93551,Famotidine,Urticaria,8,
+263,99368,Genvoya,HIV Infection,10,
+264,128974,Levonorgestrel,Birth Control,9,"cra,ble"
+265,208949,Belsomra,Insomnia,3,
+266,230942,Milnacipran,Fibromyalgia,8,
+267,153585,Tigan,Nausea/Vomiting,10,
+268,117672,Nortriptyline,Depression,8,
+269,116858,Lamictal,Bipolar Disorder,9,
+270,58720,Azelaic acid,Rosacea,10,
+271,164370,Diclofenac,Migraine,9,
+272,60497,Ranexa,Angina,9,
+273,141817,Escitalopram,Anxiety,9,
+274,201512,Zoloft,Depression,1,"dia,anx,swe"
+275,170507,Quetiapine,Depression,10,wg
+276,47805,Adapalene,Acne,9,
+277,79025,Plan B One-Step,Emergency Contraception,1,
+278,137273,Isotretinoin,Acne,10,
+279,47520,Tapentadol,Pain,6,
+280,111369,Ledipasvir / sofosbuvir,Hepatitis C,10,
+281,101088,Rexulti,Major Depressive Disorder,10,
+282,158019,Accutane,Acne,10,
+283,12003,Metaxalone,Muscle Spasm,1,
+284,112310,Gabapentin,Hot Flashes,10,
+285,160400,Buspirone,Anxiety,3,
+286,64758,Sertraline,Anxiety and Stress,4,"nau,moo"
+287,47260,Creatine,Herbal Supplementation,7,dia
+288,155672,Metronidazole,Bacterial Vaginitis,10,
+289,13115,Xolair,Urticaria,6,wg
+290,112517,Lunesta,Insomnia,1,
+291,204166,Dilantin,Seizures,9,"ras,con,nau,diz"
+292,4838,Belviq,Weight Loss,10,
+293,59971,NuvaRing,Birth Control,8,"cra,lib"
+294,196804,Paroxetine,Panic Disorder,10,
+295,137721,Enbrel,Rheumatoid Arthritis,5,
+296,64237,Sertraline,Depression,10,
+297,7131,Aluminum chloride hexahydrate,Hyperhidrosis,10,
+298,177734,Duloxetine,Persistent Depressive Disorder,10,
+299,107525,Implanon,Birth Control,9,"moo,wg"

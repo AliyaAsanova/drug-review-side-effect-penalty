@@ -1,0 +1,26 @@
+{
+ "reviews": 300,
+ "gold_mentions": 239,
+ "reviews_with_any_gold": 132,
+ "raw": {
+  "tp": 182,
+  "fp": 162,
+  "fn": 57,
+  "P": 0.5290697674418605,
+  "R": 0.7615062761506276,
+  "F1": 0.6243567753001716
+ },
+ "refined": {
+  "tp": 176,
+  "fp": 79,
+  "fn": 63,
+  "P": 0.6901960784313725,
+  "R": 0.7364016736401674,
+  "F1": 0.7125506072874495
+ },
+ "removed_by_rules": 89,
+ "removed_correctly": 83,
+ "review_any_raw_P": null,
+ "raw_review_any_acc": 0.7566666666666667,
+ "refined_review_any_acc": 0.8366666666666667
+}
