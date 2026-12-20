@@ -13,9 +13,10 @@ UCI Machine Learning Repository (https://doi.org/10.24432/C5SK5S, CC BY 4.0) and
 | Folder | What it contains |
 |---|---|
 | `analysis/` | Cleaning, deduplication, side-effect lexicon with negation and target-symptom rules (`common.py`), penalty model, evaluation and figures of the original analysis |
-| `revision/` | Revision analyses: product groups (`groups.py`), main fixed-effects model, robustness checks, per-condition models with Benjamini-Hochberg, burden bootstrap (`08_revision.py`); product-disjoint GroupKFold (`09_groupkfold.py`); lexicon validation (`10_validate.py`); LaTeX tables (`11_latex.py`) |
-| `results/` | Output tables (CSV/JSON) used in the article |
-| `annotations/` | Manual side-effect labels for the 300-review validation sample (random seed 42), by Drugs.com review ID; review texts are taken from the dataset |
+| `revision/` | Revision analyses: product groups (`groups.py`), main fixed-effects model, robustness checks, per-condition models with Benjamini-Hochberg, burden bootstrap (`08_revision.py`); product-disjoint GroupKFold (`09_groupkfold.py`); lexicon validation (`10_validate.py`); LaTeX tables (`11_latex.py`); sensitivity analysis restricted to well-validated side effects and without antiemetic reviews (`12_sensitivity_validated.py`) |
+| `results/` | Output tables (CSV/JSON) used in the article, and `deduplicated_split_ids.csv`, the review IDs of the deduplicated training and test sets (reference benchmark split) |
+| `annotation/` | Annotation guideline (Supplementary File S1), the 100-review subset for the second annotator (`kappa_subset_idx.csv`) and the Cohen's kappa script (`kappa.py`) |
+| `annotations/` | First-annotator side-effect labels for the 300-review validation sample (random seed 42), by Drugs.com review ID; review texts are taken from the dataset |
 | `notebooks/` | Exploratory notebook and DistilBERT fine-tuning notebook (Google Colab) |
 
 ## Running
@@ -30,6 +31,9 @@ python revision/11_latex.py
 ```
 
 A fixed random seed (42) is used throughout.
+
+## Annotation
+The first annotation of the 300 validation reviews was produced by an AI language model (Claude, Anthropic) following `annotation/annotation_guideline.md`; it did not see the lexicon output but had access to the lexicon rules. A second, human annotator labels a random subset of 100 reviews; agreement is computed with `python annotation/kappa.py <file>`.
 
 ## Annotation codes
 `gold_side_effects` lists the side effects reported as adverse effects of the reviewed drug:

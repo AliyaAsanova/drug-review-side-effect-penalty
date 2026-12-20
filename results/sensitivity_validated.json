@@ -1,0 +1,47 @@
+{
+ "five": {
+  "main": {
+   "nausea": -0.3539,
+   "headache": -0.6789,
+   "bleeding/spotting": -0.3577,
+   "cramps": 0.0763,
+   "diarrhea": -0.9087
+  },
+  "five_only": {
+   "nausea": -0.6095,
+   "headache": -0.8387,
+   "bleeding/spotting": -0.2778,
+   "cramps": 0.069,
+   "diarrhea": -1.068
+  },
+  "lo": {
+   "nausea": -0.7254,
+   "headache": -0.9189,
+   "bleeding/spotting": -0.4925,
+   "cramps": -0.245,
+   "diarrhea": -1.234
+  },
+  "hi": {
+   "nausea": -0.4936,
+   "headache": -0.7584,
+   "bleeding/spotting": -0.0631,
+   "cramps": 0.3829,
+   "diarrhea": -0.9019
+  }
+ },
+ "spearman_five": 0.8999999999999998,
+ "vom_indication_reviews": 1022,
+ "vom_mentions_in_indication": 35,
+ "vomiting_excl_indication": [
+  -1.362,
+  -1.548,
+  -1.176
+ ],
+ "nausea_excl_indication": [
+  -0.358,
+  -0.462,
+  -0.254
+ ],
+ "spearman_excl_ind": 0.996103896103896,
+ "n_excl": 124888
+}
