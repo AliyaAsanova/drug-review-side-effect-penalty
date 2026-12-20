@@ -33,7 +33,7 @@ python revision/11_latex.py
 A fixed random seed (42) is used throughout.
 
 ## Annotation
-The first annotation of the 300 validation reviews was produced by an AI language model (Claude, Anthropic) following `annotation/annotation_guideline.md`; it did not see the lexicon output but had access to the lexicon rules. A second, human annotator labels a random subset of 100 reviews; agreement is computed with `python annotation/kappa.py <file>`.
+The first annotation of the 300 validation reviews was produced by an AI language model (Claude, Anthropic) following `annotation/annotation_guideline.md`; it did not see the lexicon output but had access to the lexicon rules. Inter-annotator agreement has not been measured. For future double annotation, `annotation/kappa_subset_idx.csv` lists a random subset of 100 reviews and `python annotation/kappa.py <file>` computes Cohen's kappa.
 
 ## Annotation codes
 `gold_side_effects` lists the side effects reported as adverse effects of the reviewed drug:
